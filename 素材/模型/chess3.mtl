@@ -1,0 +1,9 @@
+# Blender 5.0.1 MTL File: 'chess1.blend'
+# www.blender.org
+
+newmtl gray_chess
+Ka 0.6 0.6 0.6
+Kd 0.6 0.6 0.6
+Ks 0.4 0.4 0.4
+Ns 50.0
+map_Kd white.jpg
